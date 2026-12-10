@@ -3,7 +3,7 @@
     "name": "Power2-edited",
     "author": "appuzlotatheog",
     "description": "",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "configVersion": 35,
     "config": "config.json",
     "screenshots": [
@@ -12,6 +12,11 @@
         "screenshots/3-39d57aef.png"
     ],
     "changelog": [
+        {
+            "version": "1.0.1",
+            "date": "2026-12-10",
+            "notes": "patch"
+        },
         {
             "version": "1.0.0",
             "date": "2026-12-10",

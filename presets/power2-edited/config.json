@@ -103,7 +103,7 @@
                     "tertiary": ""
                 }
             },
-            "type": "scheme-rainbow"
+            "type": "scheme-fidelity"
         },
         "qrDecoration": true,
         "qrStyle": "pixel",
@@ -170,137 +170,14 @@
                 "y": 610
             },
             {
-                "id": "widget_phone_tower_1791770252785",
-                "lockBehavior": "hide",
-                "pinned": true,
-                "placementStrategy": "free",
-                "positions": {
-                    "HDMI-A-1": {
-                        "x": 312,
-                        "y": 34,
-                        "refWidth": 1920,
-                        "refHeight": 1080
-                    }
-                },
-                "refHeight": 1080,
-                "refWidth": 1920,
-                "widgetId": "phone_tower",
-                "x": 312,
-                "y": 34
-            },
-            {
-                "id": "widget_calendar_month_tall_1791770316682",
-                "lockBehavior": "center",
-                "lockPositions": {
-                    "HDMI-A-1": {
-                        "x": 1060,
-                        "y": 294,
-                        "refWidth": 1920,
-                        "refHeight": 1080
-                    }
-                },
-                "pinned": true,
-                "placementStrategy": "free",
-                "positions": {
-                    "HDMI-A-1": {
-                        "x": 1390,
-                        "y": 42,
-                        "refWidth": 1920,
-                        "refHeight": 1080
-                    }
-                },
-                "refHeight": 1080,
-                "refWidth": 1920,
-                "widgetId": "calendar_month_tall",
-                "x": 1390,
-                "y": 42
-            },
-            {
-                "id": "widget_clock_california_1792472047561",
-                "lockBehavior": "hide",
-                "pinned": true,
-                "placementStrategy": "free",
-                "positions": {
-                    "HDMI-A-1": {
-                        "x": 1642,
-                        "y": 42,
-                        "refWidth": 1920,
-                        "refHeight": 1080
-                    }
-                },
-                "refHeight": 1080,
-                "refWidth": 1920,
-                "widgetId": "clock_california",
-                "x": 1642,
-                "y": 42
-            },
-            {
-                "id": "widget_translator_widget_1792472085841",
-                "lockBehavior": "hide",
-                "pinned": true,
-                "placementStrategy": "free",
-                "positions": {
-                    "HDMI-A-1": {
-                        "x": 1642,
-                        "y": 296,
-                        "refWidth": 1920,
-                        "refHeight": 1080
-                    }
-                },
-                "refHeight": 1080,
-                "refWidth": 1920,
-                "widgetId": "translator_widget",
-                "x": 1642,
-                "y": 296
-            },
-            {
-                "id": "widget_water_glass_1792472144730",
-                "lockBehavior": "hide",
-                "pinned": true,
-                "placementStrategy": "free",
-                "positions": {
-                    "HDMI-A-1": {
-                        "x": 1390,
-                        "y": 798,
-                        "refWidth": 1920,
-                        "refHeight": 1080
-                    }
-                },
-                "refHeight": 1080,
-                "refWidth": 1920,
-                "widgetId": "water_glass",
-                "x": 1390,
-                "y": 798
-            },
-            {
-                "id": "widget_todo_focus_1792472151471",
-                "lockBehavior": "hide",
-                "pinned": true,
-                "placementStrategy": "free",
-                "positions": {
-                    "HDMI-A-1": {
-                        "x": 1390,
-                        "y": 548,
-                        "refWidth": 1920,
-                        "refHeight": 1080
-                    }
-                },
-                "refHeight": 1080,
-                "refWidth": 1920,
-                "widgetId": "todo_focus",
-                "x": 1390,
-                "y": 548
-            },
-            {
                 "asset": "photo0",
                 "id": "widget_photo_plain_2x1_1792472192629",
-                "imagePath": "$HOME/Pictures/Wallpapers/trees.gif",
+                "imagePath": "$HOME/.config/illogical-impulse/presets/Power2-edited_photo0.gif",
                 "lockBehavior": "hide",
-                "pinned": true,
                 "placementStrategy": "free",
                 "positions": {
                     "HDMI-A-1": {
-                        "x": 60,
+                        "x": 1390,
                         "y": 800,
                         "refWidth": 1920,
                         "refHeight": 1080
@@ -309,46 +186,8 @@
                 "refHeight": 1080,
                 "refWidth": 1920,
                 "widgetId": "photo_plain_2x1",
-                "x": 60,
+                "x": 1390,
                 "y": 800
-            },
-            {
-                "id": "widget_bluetooth_battery_1792472222662",
-                "lockBehavior": "hide",
-                "pinned": true,
-                "placementStrategy": "free",
-                "positions": {
-                    "HDMI-A-1": {
-                        "x": 310,
-                        "y": 540,
-                        "refWidth": 1920,
-                        "refHeight": 1080
-                    }
-                },
-                "refHeight": 1080,
-                "refWidth": 1920,
-                "widgetId": "bluetooth_battery",
-                "x": 310,
-                "y": 540
-            },
-            {
-                "id": "widget_email_inbox_1792472263847",
-                "lockBehavior": "hide",
-                "pinned": true,
-                "placementStrategy": "free",
-                "positions": {
-                    "HDMI-A-1": {
-                        "x": 60,
-                        "y": 34,
-                        "refWidth": 1920,
-                        "refHeight": 1080
-                    }
-                },
-                "refHeight": 1080,
-                "refWidth": 1920,
-                "widgetId": "email_inbox",
-                "x": 60,
-                "y": 34
             },
             {
                 "id": "widget_media_lyrics_1796875098220",
@@ -356,21 +195,20 @@
                 "monitors": [
                     "HDMI-A-1"
                 ],
-                "pinned": true,
                 "placementStrategy": "free",
                 "positions": {
                     "HDMI-A-1": {
-                        "x": 60,
+                        "x": 1390,
                         "y": 800,
                         "refWidth": 1920,
                         "refHeight": 1080
                     }
                 },
-                "widgetId": "media_lyrics",
-                "x": 60,
-                "y": 800,
+                "refHeight": 1080,
                 "refWidth": 1920,
-                "refHeight": 1080
+                "widgetId": "media_lyrics",
+                "x": 1390,
+                "y": 800
             },
             {
                 "id": "widget_media_cover_1796875838004",
@@ -378,19 +216,102 @@
                 "monitors": [
                     "HDMI-A-1"
                 ],
-                "pinned": true,
                 "placementStrategy": "free",
                 "positions": {
                     "HDMI-A-1": {
-                        "x": 60,
-                        "y": 290,
+                        "x": 1390,
+                        "y": 280,
                         "refWidth": 1920,
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "media_cover",
-                "x": 60,
-                "y": 290,
+                "x": 1390,
+                "y": 280
+            },
+            {
+                "id": "widget_clock_word_1796917307351",
+                "lockBehavior": "hide",
+                "monitors": [
+                    "HDMI-A-1"
+                ],
+                "placementStrategy": "free",
+                "positions": {
+                    "HDMI-A-1": {
+                        "x": 1390,
+                        "y": 20,
+                        "refWidth": 1920,
+                        "refHeight": 1080
+                    }
+                },
+                "widgetId": "clock_word",
+                "x": 1390,
+                "y": 20,
+                "refWidth": 1920,
+                "refHeight": 1080
+            },
+            {
+                "id": "widget_resource_columns_1796917346692",
+                "lockBehavior": "hide",
+                "monitors": [
+                    "HDMI-A-1"
+                ],
+                "placementStrategy": "free",
+                "positions": {
+                    "HDMI-A-1": {
+                        "x": 1650,
+                        "y": 530,
+                        "refWidth": 1920,
+                        "refHeight": 1080
+                    }
+                },
+                "widgetId": "resource_columns",
+                "x": 1650,
+                "y": 530,
+                "refWidth": 1920,
+                "refHeight": 1080
+            },
+            {
+                "id": "widget_calendar_pill_1796917427501",
+                "lockBehavior": "hide",
+                "monitors": [
+                    "HDMI-A-1"
+                ],
+                "placementStrategy": "free",
+                "positions": {
+                    "HDMI-A-1": {
+                        "x": 1650,
+                        "y": 60,
+                        "refWidth": 1920,
+                        "refHeight": 1080
+                    }
+                },
+                "widgetId": "calendar_pill",
+                "x": 1650,
+                "y": 60,
+                "refWidth": 1920,
+                "refHeight": 1080
+            },
+            {
+                "id": "widget_weather_card_1796917476389",
+                "lockBehavior": "hide",
+                "monitors": [
+                    "HDMI-A-1"
+                ],
+                "placementStrategy": "free",
+                "positions": {
+                    "HDMI-A-1": {
+                        "x": 1650,
+                        "y": 280,
+                        "refWidth": 1920,
+                        "refHeight": 1080
+                    }
+                },
+                "widgetId": "weather_card",
+                "x": 1650,
+                "y": 280,
                 "refWidth": 1920,
                 "refHeight": 1080
             }
@@ -482,7 +403,7 @@
             {
                 "monitor": "HDMI-A-1",
                 "screen": 0,
-                "path": "$HOME/.config/illogical-impulse/presets/Power2_screen0.jpg",
+                "path": "$HOME/.config/illogical-impulse/presets/Power2-edited_screen0.jpg",
                 "asset": "screen0",
                 "framings": []
             }
@@ -523,7 +444,7 @@
         "wallpaperAnimation": "random",
         "wallpaperEngineAssetsPath": "",
         "wallpaperEngineId": "3537766959",
-        "wallpaperPath": "$HOME/.config/illogical-impulse/presets/GoogleBook.png",
+        "wallpaperPath": "$HOME/Pictures/Wallpapers/ChatGPT Image Aug 2, 2026, 12_24_00 PM.png",
         "widgets": {
             "ai_chat": {
                 "enable": false,
@@ -2319,7 +2240,7 @@
                 {
                     "centered": false,
                     "id": "search",
-                    "visible": true
+                    "visible": false
                 }
             ],
             "right": [
@@ -3676,7 +3597,7 @@
         "dynamicAlbumColors": true,
         "filterDuplicatePlayers": true,
         "preferMusicPlayers": true,
-        "priorityPlayer": "youtube-music",
+        "priorityPlayer": "tauonmb",
         "showUntaggedMedia": true
     },
     "mediaDownloader": {
@@ -4138,7 +4059,7 @@
             "textFadeIn": true,
             "thinkingDefault": ""
         },
-        "bannerImage": "$HOME/.config/illogical-impulse/presets/Power2_banner.png",
+        "bannerImage": "$HOME/.config/illogical-impulse/presets/Power2-edited_banner.png",
         "booru": {
             "allowNsfw": false,
             "defaultProvider": "yandere",
@@ -4162,16 +4083,16 @@
         "dashboardEnabled": true,
         "dashboardEntranceAnimations": false,
         "dashboardHeader": {
-            "avatarShape": "Cookie9Sided",
+            "avatarShape": "Ghostish",
             "buttonsDesign": "circles",
             "customText": "",
-            "profileImageType": "user_profile",
-            "textMode": "uptime"
+            "profileImageType": "distro",
+            "textMode": "username"
         },
         "dashboardStyle": "controlCenter",
         "dashboardSubHeader": {
             "customText": "",
-            "greetingSubtextMode": "uptime"
+            "greetingSubtextMode": "none"
         },
         "enableBanner": true,
         "keepLeftSidebarLoaded": true,
@@ -4631,7 +4552,7 @@
     },
     "userProfile": {
         "avatarColor": "primary",
-        "avatarShape": "Cookie9Sided",
+        "avatarShape": "Square",
         "imageStyle": "custom"
     },
     "vitals": {

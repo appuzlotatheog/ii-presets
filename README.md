@@ -4,7 +4,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 
 ## Available Presets
 
-- **Power2-edited** (`power2-edited`, v1.0.0)
+- **Power2-edited** (`power2-edited`, v1.0.1)
 
 ## How to Install
 
