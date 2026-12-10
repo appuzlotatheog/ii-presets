@@ -1,0 +1,24 @@
+{
+    "schema": 1,
+    "name": "Power2-edited",
+    "author": "appuzlotatheog",
+    "description": "",
+    "version": "1.0.0",
+    "configVersion": 35,
+    "config": "config.json",
+    "screenshots": [
+        "screenshots/1-39d57aef.png"
+    ],
+    "changelog": [
+        {
+            "version": "1.0.0",
+            "date": "2026-12-10",
+            "notes": "First release."
+        }
+    ],
+    "wallpaper": "wallpaper.png",
+    "banner": "banner.png",
+    "screens": [
+        "screen0.jpg"
+    ]
+}
