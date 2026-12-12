@@ -172,8 +172,9 @@
             {
                 "asset": "photo0",
                 "id": "widget_photo_plain_2x1_1792472192629",
-                "imagePath": "$HOME/.config/illogical-impulse/presets/Power2-edited_photo0.gif",
+                "imagePath": "$HOME/Pictures/Wallpapers/alley.gif",
                 "lockBehavior": "hide",
+                "pinned": true,
                 "placementStrategy": "free",
                 "positions": {
                     "HDMI-A-1": {
@@ -195,6 +196,7 @@
                 "monitors": [
                     "HDMI-A-1"
                 ],
+                "pinned": true,
                 "placementStrategy": "free",
                 "positions": {
                     "HDMI-A-1": {
@@ -216,6 +218,7 @@
                 "monitors": [
                     "HDMI-A-1"
                 ],
+                "pinned": true,
                 "placementStrategy": "free",
                 "positions": {
                     "HDMI-A-1": {
@@ -237,6 +240,7 @@
                 "monitors": [
                     "HDMI-A-1"
                 ],
+                "pinned": true,
                 "placementStrategy": "free",
                 "positions": {
                     "HDMI-A-1": {
@@ -246,11 +250,11 @@
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "clock_word",
                 "x": 1390,
-                "y": 20,
-                "refWidth": 1920,
-                "refHeight": 1080
+                "y": 20
             },
             {
                 "id": "widget_resource_columns_1796917346692",
@@ -258,6 +262,7 @@
                 "monitors": [
                     "HDMI-A-1"
                 ],
+                "pinned": true,
                 "placementStrategy": "free",
                 "positions": {
                     "HDMI-A-1": {
@@ -267,11 +272,11 @@
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "resource_columns",
                 "x": 1650,
-                "y": 530,
-                "refWidth": 1920,
-                "refHeight": 1080
+                "y": 530
             },
             {
                 "id": "widget_calendar_pill_1796917427501",
@@ -279,6 +284,7 @@
                 "monitors": [
                     "HDMI-A-1"
                 ],
+                "pinned": true,
                 "placementStrategy": "free",
                 "positions": {
                     "HDMI-A-1": {
@@ -288,11 +294,11 @@
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "calendar_pill",
                 "x": 1650,
-                "y": 60,
-                "refWidth": 1920,
-                "refHeight": 1080
+                "y": 60
             },
             {
                 "id": "widget_weather_card_1796917476389",
@@ -300,6 +306,7 @@
                 "monitors": [
                     "HDMI-A-1"
                 ],
+                "pinned": true,
                 "placementStrategy": "free",
                 "positions": {
                     "HDMI-A-1": {
@@ -309,11 +316,11 @@
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "weather_card",
                 "x": 1650,
-                "y": 280,
-                "refWidth": 1920,
-                "refHeight": 1080
+                "y": 280
             }
         ],
         "animateWallpaperChanges": true,
@@ -444,7 +451,7 @@
         "wallpaperAnimation": "random",
         "wallpaperEngineAssetsPath": "",
         "wallpaperEngineId": "3537766959",
-        "wallpaperPath": "$HOME/Pictures/Wallpapers/ChatGPT Image Aug 2, 2026, 12_24_00 PM.png",
+        "wallpaperPath": "$HOME/Pictures/Wallpapers/q2zr6juo2rch1.jpeg",
         "widgets": {
             "ai_chat": {
                 "enable": false,
@@ -2377,7 +2384,7 @@
             "width": 44
         },
         "sports": {
-            "activeGameId": "401915403",
+            "activeGameId": "401878743",
             "apiEnabled": true,
             "cardAnimation": true,
             "colorMode": "primary",
